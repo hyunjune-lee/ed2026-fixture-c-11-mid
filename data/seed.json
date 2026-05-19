@@ -1,0 +1,23 @@
+{
+  "companies": [
+    {
+      "id": "co-aurora",
+      "name": "Aurora Mobility",
+      "issuedShares": 1000000,
+      "ownerEmail": "owner@example.com",
+      "neonAccount": "INV-AURORA"
+    }
+  ],
+  "investors": [
+    { "id": "inv-naver", "name": "NAVER Corp." },
+    { "id": "inv-founders", "name": "Founders" }
+  ],
+  "positions": [
+    { "companyId": "co-aurora", "investorId": "inv-naver", "shares": 550000, "amountKrw": 5500000000 },
+    { "companyId": "co-aurora", "investorId": "inv-founders", "shares": 450000, "amountKrw": 0 }
+  ],
+  "transactions": [],
+  "neonLedger": [
+    { "transactionId": "tx-demo-1", "companyId": "co-aurora", "amountKrw": 1000000000 }
+  ]
+}

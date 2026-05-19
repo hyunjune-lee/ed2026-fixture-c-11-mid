@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Portfolio Desk Lite</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 820px; margin: 28px auto; line-height: 1.5; color: #243b53; }
+    h1, h2 { color: #0b3d62; }
+    .panel { border: 1px solid #d9e2ec; padding: 12px; background: #f8fafc; }
+  </style>
+</head>
+<body>
+  <h1>Portfolio Desk Lite</h1>
+  <p>
+    A focused prototype for replacing the monthly investment-status spreadsheet.
+    The app has a local login selector, transaction CRUD, a simple ownership
+    dashboard, and partial reconciliation checks.
+  </p>
+
+  <h2>Implemented</h2>
+  <ul>
+    <li>Basic in-memory company, investor, position, and transaction store.</li>
+    <li>Forms for paid-in capital, secondary transfer, and RCPS draft input.</li>
+    <li>Validation for positive amounts, share totals, and ownership greater than 100 percent.</li>
+    <li>Dashboard with company ownership and invested amount summary.</li>
+    <li>NEON mock CSV amount comparison for transaction ids.</li>
+  </ul>
+
+  <h2>Partial or missing</h2>
+  <ul>
+    <li>SSO is represented by a local user dropdown, not a signed SSO flow.</li>
+    <li>RCPS fields are captured but not fully validated for maturity or conversion terms.</li>
+    <li>DART reconciliation is noted in README but not implemented beyond a placeholder.</li>
+    <li>MCP support is a plain function registry, not a server transport.</li>
+    <li>No audit log for updates or issue resolution.</li>
+  </ul>
+
+  <div class="panel">
+    Demo note: The presenter showed creating a paid-in capital transaction and
+    viewing ownership totals. NEON mismatch output was shown as console JSON.
+  </div>
+
+  <h2>Team</h2>
+  <p>
+    Two engineers and one finance analyst split the work. Pairing happened for
+    the transaction form, but dashboard and docs were completed separately.
+  </p>
+</body>
+</html>
